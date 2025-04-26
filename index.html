@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Constraint Layout Playground</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Constraint Layout Playground</h1>
+    <p>Interactive widget layout engine with soft constraints and iterative relaxation.</p>
+  </header>
+
+  <main>
+    <section class="panel scene">
+      <h2>Layout Surface</h2>
+      <canvas id="scene" width="860" height="460"></canvas>
+    </section>
+
+    <section class="panel controls">
+      <h2>Constraint Controls</h2>
+      <label>Spacing constraint
+        <input id="spacing" type="range" min="20" max="180" value="90" />
+      </label>
+      <label>Center pull
+        <input id="center" type="range" min="0" max="100" value="45" />
+      </label>
+      <label>Iterations / frame
+        <input id="iters" type="range" min="1" max="20" value="8" />
+      </label>
+      <div class="actions">
+        <button id="add">Add Widget</button>
+        <button id="shuffle">Shuffle</button>
+        <button id="toggle">Pause</button>
+      </div>
+      <article class="stats">
+        <p>Widgets: <strong id="count">0</strong></p>
+        <p>Total error: <strong id="error">0</strong></p>
+        <p>Tip: drag widgets to pin temporary constraints.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
